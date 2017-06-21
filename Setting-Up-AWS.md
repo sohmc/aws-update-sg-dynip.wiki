@@ -2,7 +2,7 @@
 
 This script relies upon your knowledge of your own VPC.  In normal setups, your VPC consists of several security groups.  In order for this script to work, ensure that you have a security group that has one ingress route that allows ALL TRAFFIC from your IP address.  It should look something like this:
 
-(insert image here)
+[[images/security_group_example.png]]
 
 (Note that that is not an actual IP address and you must replace it with your own)
 

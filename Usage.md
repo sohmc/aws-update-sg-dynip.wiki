@@ -1,4 +1,3 @@
-# Usage
 ```
 usage: update_aws_sg.py [-c <config file>] \
              -s <security group> [-f] \
